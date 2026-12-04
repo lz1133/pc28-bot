@@ -1,1 +1,1 @@
-{"latest": {"period": "3514478", "nums": [4, 3, 2], "sum": 9, "type": "小单"}, "next_period": "3514479", "prediction": {"kill": "大双", "main": ["大单", "小单"], "defense": "小双", "temas": [8, 11, 12, 15]}, "stats": {"total": 427, "main": 219, "def": 102, "tema": 115}, "last_verify": null}
+{"latest": {"period": "3514486", "nums": [9, 7, 7], "sum": 23, "type": "大单"}, "next_period": "3514487", "prediction": {"kill": "大单", "main": ["小单", "小双"], "defense": "大双", "temas": [10, 12, 14, 18]}, "stats": {"total": 428, "main": 220, "def": 102, "tema": 116}, "last_verify": null}
